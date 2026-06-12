@@ -1,0 +1,11 @@
+{
+  "name": "sharebird-repositioning-launch",
+  "description": "Walks a PMM through turning an approved repositioning into a launch \u2014 a cross-functional implications map (every surface gets an owner), a P0 scope that makes the new promise credible, and a GTM page locking goal, metrics, message, campaign, enablement, and legacy cleanup. Produces a populated XLSX plus a Markdown launch summary. Triggers on phrases like 'repositioning launch plan', 'implications map', 'P0 scope', 'GTM doc', 'launch the new positioning', 'legacy cleanup plan', 'tiger team for a repositioning', and any work on shipping a repositioning to market.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sharebird",
+    "email": "hello@sharebird.com"
+  },
+  "homepage": "https://github.com/Sharebird/sharebird-repositioning-launch-skill",
+  "license": "MIT"
+}

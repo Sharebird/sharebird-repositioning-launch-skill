@@ -1,0 +1,35 @@
+{
+  "company": "Acme (workflow SaaS)",
+  "implications": [
+    [
+      "Web, SEO & metadata",
+      "PMM driver",
+      "Fix legacy pages",
+      "Cleanup scope",
+      "Yes",
+      "Old story keeps ranking",
+      "Weekly"
+    ]
+  ],
+  "p0": [
+    [
+      "Core work view",
+      "Ops teams expect a board view",
+      "Yes",
+      "Board view by launch",
+      "Defer custom fields",
+      "Product + Eng"
+    ]
+  ],
+  "gtm": [
+    [
+      "Goal",
+      "Make 'Acme for every team' simple enough to remember."
+    ],
+    [
+      "Legacy cleanup",
+      "~400 pages still telling the old story."
+    ]
+  ],
+  "output_path": "~/Downloads/repositioning-launch.xlsx"
+}

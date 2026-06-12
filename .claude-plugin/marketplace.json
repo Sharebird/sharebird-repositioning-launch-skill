@@ -1,0 +1,16 @@
+{
+  "name": "repositioning-launch-skill",
+  "description": "Sharebird marketplace \u2014 Repositioning Launch skill for PMMs shipping a repositioning across product, web, sales, and campaign surfaces.",
+  "owner": {
+    "name": "Sharebird",
+    "email": "hello@sharebird.com",
+    "url": "https://sharebird.com"
+  },
+  "plugins": [
+    {
+      "name": "sharebird-repositioning-launch",
+      "source": ".",
+      "description": "Implications map, P0 credibility scope, and the GTM page. Produces a populated XLSX plus a Markdown launch summary."
+    }
+  ]
+}
